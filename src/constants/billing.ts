@@ -1,6 +1,6 @@
 /** Store product ids. Create both as consumables in App Store Connect and Google Play. */
 export const PHOTO_PACK_30_ID = "photos_30";
-export const PHOTO_PACK_LARGE_ID = "photos_100000000";
+export const PHOTO_PACK_LARGE_ID = "photos_100";
 
 export const FREE_SAVE_CREDITS = 20;
 

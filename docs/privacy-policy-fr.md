@@ -1,7 +1,7 @@
 # Politique de confidentialité de snapPDF
 
 **Date d'entrée en vigueur :** 6 septembre 2026  
-**Dernière mise à jour :** 6 septembre 2026
+**Dernière mise à jour :** 10 novembre 2026
 
 Merci d'utiliser snapPDF (l'« Application »). L'Application est développée par kikiwen (« nous ») pour scanner, organiser des photos de factures et générer des fichiers PDF.
 
@@ -76,6 +76,7 @@ Nous utilisons les données décrites ci-dessus uniquement sur votre appareil po
 - Sur iOS, si l'accès via l'application Fichiers est activé, vous pouvez consulter les PDF de l'Application via le gestionnaire de fichiers système.
 - L'Application ne effectue pas de sauvegarde cloud. Sauvegardez vos fichiers importants vous-même via la fonction de partage.
 - **La désinstallation de l'Application supprime définitivement toutes les photos et PDF de son répertoire privé**, sans possibilité de récupération. Sauvegardez vos fichiers importants avant de désinstaller.
+- **Le solde de photos achetées est conservé uniquement dans l'Application sur ce téléphone.** Il n'est pas synchronisé vers un autre téléphone et disparaît si vous désinstallez l'Application.
 
 ---
 

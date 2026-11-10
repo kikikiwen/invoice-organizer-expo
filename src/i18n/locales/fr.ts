@@ -62,7 +62,7 @@ export const fr: Strings = {
     "Les 20 premières photos sont gratuites. Ensuite, vous pouvez acheter 30 ou 100000000 photos.",
   packTitle: (count) => `${count.toLocaleString("fr-FR")} photos`,
   purchaseTerms:
-    "Le paiement est débité de votre compte Apple ou Google. Les photos achetées s'ajoutent au solde, et chaque enregistrement en retire une.",
+    "Le paiement est débité de votre compte Apple ou Google. Les photos achetées s'ajoutent au solde, et chaque enregistrement en retire une. Le solde reste uniquement sur ce téléphone. Il ne passe pas sur un autre téléphone et disparaît si vous désinstallez l'application.",
   purchaseFailed: "L'achat n'a pas abouti",
   purchasesUnavailable: "Connexion au magasin impossible",
   quotaUpdateFailed: (saved) => `${saved} photos enregistrées, mais le quota n’a pas pu être mis à jour. Importation arrêtée. Ne réimportez pas les photos déjà enregistrées.`,

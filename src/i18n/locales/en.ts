@@ -60,7 +60,7 @@ export const en: Strings = {
   paywallIntro: "The first 20 photos are free. Then you can buy 30 or 100000000 more.",
   packTitle: (count) => `${count.toLocaleString("en-US")} photos`,
   purchaseTerms:
-    "Payment is charged to your Apple ID or Google account. Purchased photos are added to your balance, and each save uses one.",
+    "Payment is charged to your Apple ID or Google account. Purchased photos are added to your balance, and each save uses one. The balance stays on this phone only. It does not move to another phone, and uninstalling the app removes it.",
   purchaseFailed: "The purchase did not finish",
   purchasesUnavailable: "The store is unavailable",
   quotaBlocked: "These photos were not saved. Buy more photos, then try again.",

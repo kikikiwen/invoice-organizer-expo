@@ -21,9 +21,7 @@ export default function HomeScreen() {
   const album = useAlbumScreen();
   const entitlement = useEntitlement();
   const quotaLabel =
-    entitlement.credits == null || entitlement.credits > 10
-      ? null
-      : String(entitlement.credits);
+    entitlement.credits == null ? null : String(entitlement.credits);
   const quotaAccessLabel = album.strings.quotaRemainingAccess(
     entitlement.credits ?? 0,
   );

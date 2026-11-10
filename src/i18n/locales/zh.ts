@@ -56,7 +56,7 @@ export const zh: Strings = {
   paywallIntro: "前 20 张免费。之后可以购买 30 张或 100000000 张。",
   packTitle: (count) => `${count.toLocaleString("zh-CN")} 张`,
   purchaseTerms:
-    "付款记入你的 Apple ID 或 Google 账户。买到的张数会加进剩余额度，每保存一张扣一张。",
+    "付款记入你的 Apple ID 或 Google 账户。买到的张数会加进剩余额度，每保存一张扣一张。剩余额度只保存在这台手机上，不能换到另一台手机使用，卸载后也不会保留。",
   purchaseFailed: "购买没有完成",
   purchasesUnavailable: "当前无法连接商店",
   quotaBlocked: "这些照片还没有保存。购买后可以再扫描或导入。",

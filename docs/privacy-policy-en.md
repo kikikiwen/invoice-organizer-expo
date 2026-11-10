@@ -1,7 +1,7 @@
 # snapPDF Privacy Policy
 
 **Effective date:** September 6, 2026  
-**Last updated:** September 6, 2026
+**Last updated:** November 10, 2026
 
 Thank you for using snapPDF (the "App"). The App is developed by kikiwen ("we", "us", or "our") to scan, organize invoice photos, and generate PDF files.
 
@@ -76,6 +76,7 @@ We use the data described above only on your device to:
 - On iOS, if Files app access is enabled, you may browse PDFs in the App through the system file manager.
 - The App does not perform cloud backup. Back up important files yourself via the share feature.
 - **Uninstalling the App permanently deletes all photos and PDFs in its private directory** with no recovery. Back up important files before uninstalling.
+- **Purchased save balance is stored only in the App on this phone.** It does not sync to another phone, and uninstalling the App removes it.
 
 ---
 
