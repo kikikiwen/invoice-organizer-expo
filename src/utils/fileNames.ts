@@ -1,10 +1,12 @@
 import { getStrings } from "../i18n/getStrings";
 
-import { timestamp } from "./timestamp";
+import { photoTimestamp } from "./photoOrder";
 
 function pad(value: number): string {
   return String(value).padStart(2, "0");
 }
+
+let photoSequence = 0;
 
 export function invoiceDate(): string {
   const date = new Date();
@@ -23,9 +25,10 @@ export function parseInvoicePdfName(
   return { date: match[1], sequence: Number(match[2]) };
 }
 
-export function photoFileName(): string {
-  const suffix = Math.random().toString(36).slice(2, 8);
-  return `${getStrings().filePrefix}_${timestamp()}_${suffix}.jpg`;
+export function photoFileName(now = new Date()): string {
+  photoSequence += 1;
+  const sequence = String(photoSequence).padStart(4, "0");
+  return `${getStrings().filePrefix}_${photoTimestamp(now)}_${sequence}.jpg`;
 }
 
 export function pdfFileName(sequence: number): string {
